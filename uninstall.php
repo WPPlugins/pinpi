@@ -8,6 +8,7 @@ defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 delete_option( 'pinpi_settings' );
 delete_option( 'pinpi_capi_last' );
 delete_option( 'pinpi_feed_state' );
+delete_option( 'pinpi_review' );
 
 wp_clear_scheduled_hook( 'pinpi_feed_daily' );
 wp_clear_scheduled_hook( 'pinpi_feed_batch' );

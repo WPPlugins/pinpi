@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ Pinterest's [Terms of Service](https://policy.pinterest.com/en/terms-of-service)
 1. Settings: tag, Conversions API and catalog feed in one page.
 
 == Changelog ==
+
+= 0.1.1 =
+* A short, optional review request on the Pinpi settings page, shown only once Pinpi is working for your store. Easy to dismiss for good.
 
 = 0.1.0 =
 * First release: Pinterest tag, Conversions API with deduplication and test mode, product catalog feed (with brand, GTIN, color and size), website verification, optional Save button, consent support, classic and block checkout, server-side purchase on payment, cache-friendly page events.

@@ -201,6 +201,10 @@ class Pinpi_Settings {
 			.pp-link{margin-left:6px}
 			.pp-feed{display:flex;gap:8px;align-items:center}
 			.pp-feed input{flex:1;font-family:monospace}
+			.pp-review{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #dcdcde;border-left:5px solid #E8473F;border-radius:10px;padding:14px 18px;margin:0 0 22px}
+			.pp-review .pp-stars{font-size:26px;color:#dba617;letter-spacing:2px;white-space:nowrap}
+			.pp-review p{margin:2px 0}
+			.pp-review .pp-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 			@media (max-width:782px){.pp-status{grid-template-columns:1fr}}'
 		);
 		wp_register_script( 'pinpi-admin', false, array(), PINPI_VERSION, true );
@@ -301,6 +305,8 @@ class Pinpi_Settings {
 					<div class="pp-pill <?php echo esc_attr( $box[0] ); ?>"><b><?php echo esc_html( $box[1] ); ?></b><span><?php echo esc_html( $box[2] ); ?></span></div>
 				<?php endforeach; ?>
 			</div>
+
+			<?php Pinpi_Review::render_card(); ?>
 
 			<form method="post" action="options.php">
 				<?php settings_fields( 'pinpi' ); ?>
